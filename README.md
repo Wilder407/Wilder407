@@ -26,7 +26,7 @@ Learning applied AI and ML modeling has been genuinely rewarding, and it's opene
 | Project | Description | Stack |
 |---|---|---|
 | [Ripple: Event-orchestrator](https://github.com/Wilder407/Ripple-event-orchestrator) | 🏆 Best Tech, Girl Develop It Hackathon (Nov 2026), API-connected event manager for real-time impacts | Python, openpyxl, Anthropic API |
-| [Ursa Space Satellite Image Masking](https://github.com/Break-Through-Tech/Ursa-Space-Systems-1D-cloud-detection-in-very-high-resolution-optical-satellite-imagery) | Benchmarking cloud-detection models on Satellite Data | Python, scikit-learn, rasterio, pystac-client (Maxar Open Data STAC), Matplotlib
+| [Ursa Space Satellite Image Masking](https://github.com/Wilder407/Ursa-Space-Systems-1D-cloud-detection-in-very-high-resolution-optical-satellite-imagery) | Benchmarking cloud-detection models on Satellite Data | Python, scikit-learn, rasterio, pystac-client (Maxar Open Data STAC), Matplotlib
 | [Provenance Guard](https://github.com/Wilder407/Multi-signal-detection-pipeline-AI-vs-human-content) | Flask backend for AI content attribution using asymmetric confidence thresholds | Flask, Python, JSON |
 | [Needleman-Wunsch DNA Sequencer](https://github.com/Wilder407/dna-sequencer) | CLI tool for DNA or RNA sequence alignment | C++ |
 | [CU Boulder Unofficial Guide (RAG)](https://github.com/Wilder407/RAG-assistant-for-CU-Boulder-questions.git) | Retrieval-augmented generation pipeline answering student questions from a custom knowledge base | ChromaDB, sentence-transformers, Groq |
